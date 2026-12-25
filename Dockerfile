@@ -1,6 +1,6 @@
 FROM adoptopenjdk/openjdk11:jdk-11.0.9.1_1-alpine-slim
 
-ARG JAR_FILE=target/tetris-vaadin.jar
+ARG JAR_FILE=vaadin/target/vaadin.jar
 
 VOLUME /tmp
 COPY ${JAR_FILE} app.jar
